@@ -1,3 +1,4 @@
+//Готово
 const eventEmitter = require("events");
 const { add, subtract } = require("./add.js");
 const { myltyply, devision } = require("./multiply.js");
